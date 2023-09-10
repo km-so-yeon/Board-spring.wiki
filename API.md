@@ -1,18 +1,19 @@
+## API URL
 
-| URL                                    | Method | 기능                    |
-| -------------------------------------- | ------ | ----------------------- |
-| /                                      | GET    | 홈                      |
-| /member/sign-up                        | POST   | 회원 가입               |
-| /member/login                          | GET    | 회원 로그인             |
-| /boards/{board-id}                     | GET    | 게시판 조회             |
-| /boards/{board-id}/posts/{post-id}     | GET    | 게시물 조회             |
-| /boards/{board-id}/posts               | POST   | 게시물 추가             |
-| /boards/{board-id}/posts/{post-id}     | PUT    | 게시물 수정             |
-| /boards/{board-id}/posts/{post-id}     | DELETE | 게시물 삭제             |
-| /posts/{post-id}/comments              | GET    | 게시물 댓글 리스트 조회 |
-| /posts/{post-id}/comments              | POST   | 게시물 댓글 추가        |
-| /posts/{post-id}/comments/{comment-id} | PUT    | 게시물 댓글 수정        |
-| /posts/{post-id}/comments/{comment-id} | DELETE | 게시물 댓글 삭제        |
+| URL                                                      | Method | 기능                    |
+| -------------------------------------------------------- | ------ | ----------------------- |
+| /                                                        | GET    | 홈                      |
+| /member/sign-up                                          | POST   | 회원 가입               |
+| /member/login                                            | GET    | 회원 로그인             |
+| /boards/{board-id}                                       | GET    | 게시판 조회             |
+| /boards/{board-id}/posts/{post-id}                       | GET    | 게시물 조회             |
+| /boards/{board-id}/posts                                 | POST   | 게시물 추가             |
+| /boards/{board-id}/posts/{post-id}                       | PUT    | 게시물 수정             |
+| /boards/{board-id}/posts/{post-id}                       | DELETE | 게시물 삭제             |
+| /boards/{board-id}/posts/{post-id}/comments              | GET    | 게시물 댓글 리스트 조회 |
+| /boards/{board-id}/posts/{post-id}/comments              | POST   | 게시물 댓글 추가        |
+| /boards/{board-id}/posts/{post-id}/comments/{comment-id} | PUT    | 게시물 댓글 수정        |
+| /boards/{board-id}/posts/{post-id}/comments/{comment-id} | DELETE | 게시물 댓글 삭제        |
 
 
 ## 기능 설명
