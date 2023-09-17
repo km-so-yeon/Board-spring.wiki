@@ -46,7 +46,7 @@ GET /
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명 | 타입 | 설명 |
 | ------ | ---- | ---- |
@@ -117,7 +117,7 @@ POST /member/sign-up
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명   | 타입   | 설명     |
 | -------- | ------ | -------- |
@@ -157,7 +157,7 @@ GET /member/login
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명   | 타입   | 설명     |
 | -------- | ------ | -------- |
@@ -197,7 +197,7 @@ GET /boards/{board-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -270,7 +270,7 @@ GET /boards/{board-id}/posts/{post-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -328,7 +328,7 @@ POST /boards/{board-id}/posts
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -369,7 +369,7 @@ PUT /boards/{board-id}/posts/{post-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -411,7 +411,7 @@ DELETE /boards/{board-id}/posts/{post-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -451,7 +451,7 @@ GET /boards/{board-id}/posts/{post-id}/comments
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -525,7 +525,7 @@ POST /boards/{board-id}/posts/{post-id}/comments
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -566,7 +566,7 @@ PUT /boards/{board-id}/posts/{post-id}/comments/{comment-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명  | 타입 | 설명     |
 | ------- | ---- | -------- |
@@ -608,7 +608,7 @@ DELETE /boards/{board-id}/posts/{post-id}/comments/{comment-id}
 ```
 
 
-#### Path Parameters
+#### Parameters
 
 | 필드명    | 타입 | 설명     |
 | --------- | ---- | -------- |
