@@ -5,6 +5,8 @@
 | /                                                        | GET    | 홈                      |
 | /member/sign-up                                          | POST   | 회원 가입               |
 | /member/login                                            | GET    | 회원 로그인             |
+| /member/logout                                           | POST   | 회원 로그아웃           |
+| /member/reissue                                          | GET    | 토큰 재발급             |
 | /boards/{board-id}                                       | GET    | 게시판 조회             |
 | /boards/{board-id}/posts/{post-id}                       | GET    | 게시물 조회             |
 | /boards/{board-id}/posts                                 | POST   | 게시물 추가             |
